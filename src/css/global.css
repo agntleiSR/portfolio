@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap");
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+font-family:"Inter",sans-serif;
+
+color:white;
+
+background:
+radial-gradient(circle at top right,
+rgba(59,130,246,.18),
+transparent 35%),
+
+linear-gradient(
+135deg,
+#0a1a2f,
+#000000);
+
+min-height:100vh;
+
+overflow-x:hidden;
+
+}
+
+a{
+text-decoration:none;
+color:white;
+}
+
+button{
+font-family:inherit;
+cursor:pointer;
+}
+
+section{
+padding:0 8%;
+}

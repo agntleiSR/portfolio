@@ -1,0 +1,174 @@
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar{
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 88%;
+    max-width: 1250px;
+    height: 68px;
+
+    padding: 0 32px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(10, 26, 47, 0.75);
+    backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 18px;
+
+    box-shadow: 0 12px 30px rgba(0,0,0,.35);
+
+    z-index: 1000;
+
+    transition: all .35s ease;
+}
+
+/* ===========================
+   LOGO
+=========================== */
+
+.logo{
+    font-size: 22px;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: .5px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.logo:hover{
+    color:#3b82f6;
+}
+
+/* ===========================
+   NAV LINKS
+=========================== */
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    list-style:none;
+    gap:32px;
+}
+
+.nav-links li{
+    list-style:none;
+}
+
+.nav-links a{
+    position:relative;
+    color:#d1d5db;
+    text-decoration:none;
+    font-size:15px;
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#3b82f6;
+}
+
+/* Animated underline */
+
+.nav-links a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+
+    width:0;
+    height:2px;
+
+    background:#3b82f6;
+
+    transition:.3s;
+}
+
+.nav-links a:hover::after{
+    width:100%;
+}
+
+/* ===========================
+   SOCIAL ICONS
+=========================== */
+
+.socials{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.socials a{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    width:40px;
+    height:40px;
+
+    color:white;
+    font-size:18px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.05);
+
+    transition:.3s ease;
+}
+
+.socials a:hover{
+    background:#3b82f6;
+    color:white;
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(59,130,246,.45);
+}
+
+/* ===========================
+   SCROLL EFFECT
+=========================== */
+
+.navbar.scrolled{
+    height:60px;
+    background:rgba(10,26,47,.92);
+    box-shadow:0 15px 40px rgba(0,0,0,.45);
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media (max-width:900px){
+
+    .navbar{
+        width:94%;
+        padding:0 20px;
+        height:62px;
+    }
+
+    .logo{
+        font-size:18px;
+    }
+
+    .nav-links{
+        display:none;
+    }
+
+    .socials{
+        gap:12px;
+    }
+
+    .socials a{
+        width:36px;
+        height:36px;
+        font-size:16px;
+    }
+
+}

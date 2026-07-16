@@ -1,0 +1,55 @@
+.resume{
+
+padding:120px 8%;
+
+text-align:center;
+
+}
+
+.resume h2{
+
+font-size:52px;
+
+margin-bottom:20px;
+
+}
+
+.resume p{
+
+max-width:650px;
+
+margin:auto;
+
+color:#bfc8d8;
+
+margin-bottom:40px;
+
+}
+
+.resume button{
+
+padding:18px 40px;
+
+background:#3b82f6;
+
+color:white;
+
+border:none;
+
+border-radius:40px;
+
+font-size:18px;
+
+cursor:pointer;
+
+transition:.35s;
+
+}
+
+.resume button:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 15px 35px rgba(59,130,246,.4);
+
+}
