@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "../css/creativePortfolio.css";
+import "../css/CreativePortfolio.css";
 
 const creativeProjects = [
   {
