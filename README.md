@@ -1,16 +1,71 @@
-# React + Vite
+# Leimrei P. Sta.Rosa - Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal portfolio website built using ReactJS and Vite.
 
-Currently, two official plugins are available:
+The portfolio showcases my background as a Computer Engineering graduate, technical skills, software projects, creative design work, photography, and resume.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Responsive personal portfolio website
+- Modern dark and navy blue design
+- Home / Hero section
+- About section
+- Skills section
+- Featured projects
+- Creative portfolio
+- Canva and graphic design projects
+- Photography gallery
+- Full-screen image viewer
+- Resume download
+- Contact section
+- GitHub and LinkedIn links
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+- ReactJS
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+- React Icons
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project Structure
+
+```text
+portfolio/
+├── public/
+│   ├── Starosa_CV.pdf
+│   └── creative/
+│       ├── canva/
+│       │   ├── articut-poster.png
+│       │   ├── NM-BROCHURE.pdf
+│       │   ├── NM-powerpoint.pdf
+│       │   ├── poster-project.png
+│       │   └── rpa-act.png
+│       │
+│       └── photography/
+│           ├── UP1.jpg
+│           ├── mama-and-papa.jpg
+│           ├── car.jpg
+│           ├── georgepoint.jpg
+│           ├── oreo.jpg
+│           ├── javien.jpg
+│           ├── museum.jpg
+│           ├── pabalat_in_sanmiguel.jpg
+│           ├── bowling_with_friends.jpg
+│           ├── swimming.jpg
+│           ├── flower.jpg
+│           ├── up2.jpg
+│           ├── up3.jpg
+│           └── up.jpg
+│
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── css/
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── README.md
+├── package.json
+└── vite.config.js
